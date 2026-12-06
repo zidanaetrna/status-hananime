@@ -68,6 +68,8 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
 
       - name: Email subscribers
+        # A mail failure must not stop the data save and the page deploy below.
+        continue-on-error: true
         run: node scripts/notify.mjs
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}

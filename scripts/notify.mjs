@@ -69,7 +69,13 @@ for (const i of seen.values()) {
   for (const u of [...i.updates].reverse()) {
     if (done.has(u.id)) continue
     const subject = `[Hananime] ${LABEL[u.status] || u.status}: ${i.title}`
-    await resend('/broadcasts', { segment_id: SEGMENT, from: FROM, subject, html: html(i, u), name: subject.slice(0, 120), send: true })
+    try {
+      await resend('/broadcasts', { segment_id: SEGMENT, from: FROM, subject, html: html(i, u), name: subject.slice(0, 120), send: true })
+    } catch (e) {
+      // Keep what was already sent, so the next run does not send it twice.
+      writeJSON(sentPath, { ids: [...done] })
+      throw e
+    }
     done.add(u.id)
     count++
   }
