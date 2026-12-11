@@ -1,57 +1,57 @@
 {
  "web": {
   "fails": 0,
-  "passes": 2535,
+  "passes": 2536,
   "incident": null,
   "last": {
-   "at": "2026-12-11T00:27:21.386Z",
+   "at": "2026-12-11T00:32:38.495Z",
    "ok": true,
-   "ms": 388,
+   "ms": 715,
    "error": null
   }
  },
  "api": {
   "fails": 0,
-  "passes": 2535,
+  "passes": 2536,
   "incident": null,
   "last": {
-   "at": "2026-12-11T00:27:21.386Z",
+   "at": "2026-12-11T00:32:38.495Z",
    "ok": true,
-   "ms": 540,
+   "ms": 657,
    "error": null
   }
  },
  "stream": {
   "fails": 0,
-  "passes": 1093,
+  "passes": 1094,
   "incident": null,
   "last": {
-   "at": "2026-12-11T00:27:21.386Z",
+   "at": "2026-12-11T00:32:38.495Z",
    "ok": true,
-   "ms": 2123,
+   "ms": 986,
    "error": null
   }
  },
  "auth": {
   "fails": 0,
-  "passes": 2337,
+  "passes": 2338,
   "incident": null,
   "last": {
-   "at": "2026-12-11T00:27:21.386Z",
+   "at": "2026-12-11T00:32:38.495Z",
    "ok": true,
-   "ms": 8060,
+   "ms": 843,
    "error": null
   }
  },
  "live": {
-  "fails": 1,
-  "passes": 0,
+  "fails": 0,
+  "passes": 1,
   "incident": null,
   "last": {
-   "at": "2026-12-11T00:27:21.386Z",
-   "ok": false,
-   "ms": 25006,
-   "error": "websocket ditolak"
+   "at": "2026-12-11T00:32:38.495Z",
+   "ok": true,
+   "ms": 650,
+   "error": null
   }
  }
 }
