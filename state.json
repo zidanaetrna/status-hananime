@@ -1,56 +1,56 @@
 {
  "web": {
   "fails": 0,
-  "passes": 3155,
+  "passes": 3156,
   "incident": null,
   "last": {
-   "at": "2026-12-13T06:13:50.893Z",
+   "at": "2026-12-13T06:19:02.611Z",
    "ok": true,
-   "ms": 557,
+   "ms": 566,
    "error": null
   }
  },
  "api": {
   "fails": 0,
-  "passes": 3155,
+  "passes": 3156,
   "incident": null,
   "last": {
-   "at": "2026-12-13T06:13:50.893Z",
-   "ok": true,
-   "ms": 639,
-   "error": null
-  }
- },
- "stream": {
-  "fails": 0,
-  "passes": 48,
-  "incident": null,
-  "last": {
-   "at": "2026-12-13T06:13:50.893Z",
-   "ok": true,
-   "ms": 1913,
-   "error": null
-  }
- },
- "auth": {
-  "fails": 0,
-  "passes": 2957,
-  "incident": null,
-  "last": {
-   "at": "2026-12-13T06:13:50.893Z",
+   "at": "2026-12-13T06:19:02.611Z",
    "ok": true,
    "ms": 760,
    "error": null
   }
  },
- "live": {
+ "stream": {
   "fails": 0,
-  "passes": 620,
+  "passes": 49,
   "incident": null,
   "last": {
-   "at": "2026-12-13T06:13:50.893Z",
+   "at": "2026-12-13T06:19:02.611Z",
    "ok": true,
-   "ms": 673,
+   "ms": 1049,
+   "error": null
+  }
+ },
+ "auth": {
+  "fails": 0,
+  "passes": 2958,
+  "incident": null,
+  "last": {
+   "at": "2026-12-13T06:19:02.611Z",
+   "ok": true,
+   "ms": 832,
+   "error": null
+  }
+ },
+ "live": {
+  "fails": 0,
+  "passes": 621,
+  "incident": null,
+  "last": {
+   "at": "2026-12-13T06:19:02.611Z",
+   "ok": true,
+   "ms": 752,
    "error": null
   }
  }
