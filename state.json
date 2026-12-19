@@ -1,56 +1,56 @@
 {
  "web": {
   "fails": 0,
-  "passes": 4719,
+  "passes": 4720,
   "incident": null,
   "last": {
-   "at": "2026-12-19T05:58:15.966Z",
+   "at": "2026-12-19T06:03:31.295Z",
    "ok": true,
-   "ms": 309,
+   "ms": 280,
    "error": null
   }
  },
  "api": {
   "fails": 0,
-  "passes": 4719,
+  "passes": 4720,
   "incident": null,
   "last": {
-   "at": "2026-12-19T05:58:15.966Z",
+   "at": "2026-12-19T06:03:31.295Z",
    "ok": true,
-   "ms": 417,
+   "ms": 403,
    "error": null
   }
  },
  "stream": {
-  "fails": 14,
+  "fails": 15,
   "passes": 0,
   "incident": 4,
   "last": {
-   "at": "2026-12-19T05:58:15.966Z",
+   "at": "2026-12-19T06:03:31.295Z",
    "ok": false,
-   "ms": 5841,
+   "ms": 6355,
    "error": "https://api.hananime.fun/v1/episode/keroro-gunsou%25e2%2598%2586-2026-episode-12-subtitle-indonesia → 404"
   }
  },
  "auth": {
   "fails": 0,
-  "passes": 4521,
+  "passes": 4522,
   "incident": null,
   "last": {
-   "at": "2026-12-19T05:58:15.966Z",
+   "at": "2026-12-19T06:03:31.295Z",
    "ok": true,
-   "ms": 530,
+   "ms": 591,
    "error": null
   }
  },
  "live": {
   "fails": 0,
-  "passes": 2184,
+  "passes": 2185,
   "incident": null,
   "last": {
-   "at": "2026-12-19T05:58:15.966Z",
+   "at": "2026-12-19T06:03:31.295Z",
    "ok": true,
-   "ms": 618,
+   "ms": 403,
    "error": null
   }
  }
