@@ -1,56 +1,56 @@
 {
  "web": {
   "fails": 0,
-  "passes": 5001,
+  "passes": 5002,
   "incident": null,
   "last": {
-   "at": "2026-12-20T06:54:33.502Z",
+   "at": "2026-12-20T06:59:49.559Z",
    "ok": true,
-   "ms": 419,
+   "ms": 250,
    "error": null
   }
  },
  "api": {
   "fails": 0,
-  "passes": 5001,
+  "passes": 5002,
   "incident": null,
   "last": {
-   "at": "2026-12-20T06:54:33.502Z",
+   "at": "2026-12-20T06:59:49.559Z",
    "ok": true,
-   "ms": 535,
+   "ms": 649,
    "error": null
   }
  },
  "stream": {
-  "fails": 9,
+  "fails": 10,
   "passes": 0,
   "incident": 5,
   "last": {
-   "at": "2026-12-20T06:54:33.502Z",
+   "at": "2026-12-20T06:59:49.559Z",
    "ok": false,
-   "ms": 6533,
+   "ms": 6200,
    "error": "https://api.hananime.fun/v1/episode/ranma-%25c2%25bd-2024-3rd-season-episode-12-subtitle-indonesia → 404"
   }
  },
  "auth": {
   "fails": 0,
-  "passes": 4803,
+  "passes": 4804,
   "incident": null,
   "last": {
-   "at": "2026-12-20T06:54:33.502Z",
+   "at": "2026-12-20T06:59:49.559Z",
    "ok": true,
-   "ms": 699,
+   "ms": 723,
    "error": null
   }
  },
  "live": {
   "fails": 0,
-  "passes": 2466,
+  "passes": 2467,
   "incident": null,
   "last": {
-   "at": "2026-12-20T06:54:33.502Z",
+   "at": "2026-12-20T06:59:49.559Z",
    "ok": true,
-   "ms": 549,
+   "ms": 636,
    "error": null
   }
  }
