@@ -1,56 +1,56 @@
 {
  "web": {
   "fails": 0,
-  "passes": 4934,
+  "passes": 4935,
   "incident": null,
   "last": {
-   "at": "2026-12-20T00:58:19.310Z",
+   "at": "2026-12-20T01:03:38.240Z",
    "ok": true,
-   "ms": 190,
+   "ms": 362,
    "error": null
   }
  },
  "api": {
   "fails": 0,
-  "passes": 4934,
+  "passes": 4935,
   "incident": null,
   "last": {
-   "at": "2026-12-20T00:58:19.310Z",
+   "at": "2026-12-20T01:03:38.240Z",
    "ok": true,
-   "ms": 447,
+   "ms": 523,
    "error": null
   }
  },
  "stream": {
-  "fails": 0,
-  "passes": 147,
+  "fails": 1,
+  "passes": 0,
   "incident": null,
   "last": {
-   "at": "2026-12-20T00:58:19.310Z",
-   "ok": true,
-   "ms": 5352,
-   "error": null
+   "at": "2026-12-20T01:03:38.240Z",
+   "ok": false,
+   "ms": 6545,
+   "error": "https://api.hananime.fun/v1/episode/magical%25e2%2598%2585explorer-episode-13-subtitle-indonesia → 404"
   }
  },
  "auth": {
   "fails": 0,
-  "passes": 4736,
+  "passes": 4737,
   "incident": null,
   "last": {
-   "at": "2026-12-20T00:58:19.310Z",
+   "at": "2026-12-20T01:03:38.240Z",
    "ok": true,
-   "ms": 698,
+   "ms": 614,
    "error": null
   }
  },
  "live": {
   "fails": 0,
-  "passes": 2399,
+  "passes": 2400,
   "incident": null,
   "last": {
-   "at": "2026-12-20T00:58:19.310Z",
+   "at": "2026-12-20T01:03:38.240Z",
    "ok": true,
-   "ms": 463,
+   "ms": 533,
    "error": null
   }
  }
