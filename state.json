@@ -1,56 +1,56 @@
 {
  "web": {
   "fails": 0,
-  "passes": 6848,
+  "passes": 6849,
   "incident": null,
   "last": {
-   "at": "2026-12-27T03:21:23.104Z",
+   "at": "2026-12-27T03:26:34.573Z",
    "ok": true,
-   "ms": 454,
+   "ms": 320,
    "error": null
   }
  },
  "api": {
   "fails": 0,
-  "passes": 6848,
+  "passes": 6849,
   "incident": null,
   "last": {
-   "at": "2026-12-27T03:21:23.104Z",
+   "at": "2026-12-27T03:26:34.573Z",
    "ok": true,
-   "ms": 455,
+   "ms": 411,
    "error": null
   }
  },
  "stream": {
-  "fails": 63,
+  "fails": 64,
   "passes": 0,
   "incident": 6,
   "last": {
-   "at": "2026-12-27T03:21:23.104Z",
+   "at": "2026-12-27T03:26:34.573Z",
    "ok": false,
-   "ms": 8074,
+   "ms": 8556,
    "error": "pemutar gagal dibuka (400, 400, 400)"
   }
  },
  "auth": {
   "fails": 0,
-  "passes": 6650,
+  "passes": 6651,
   "incident": null,
   "last": {
-   "at": "2026-12-27T03:21:23.104Z",
+   "at": "2026-12-27T03:26:34.573Z",
    "ok": true,
-   "ms": 470,
+   "ms": 525,
    "error": null
   }
  },
  "live": {
   "fails": 0,
-  "passes": 4313,
+  "passes": 4314,
   "incident": null,
   "last": {
-   "at": "2026-12-27T03:21:23.104Z",
+   "at": "2026-12-27T03:26:34.573Z",
    "ok": true,
-   "ms": 423,
+   "ms": 433,
    "error": null
   }
  }
