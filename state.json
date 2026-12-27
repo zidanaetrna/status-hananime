@@ -1,56 +1,56 @@
 {
  "web": {
   "fails": 0,
-  "passes": 6982,
+  "passes": 6983,
   "incident": null,
   "last": {
-   "at": "2026-12-27T15:11:45.741Z",
+   "at": "2026-12-27T15:17:02.187Z",
    "ok": true,
-   "ms": 238,
+   "ms": 202,
    "error": null
   }
  },
  "api": {
   "fails": 0,
-  "passes": 6982,
+  "passes": 6983,
   "incident": null,
   "last": {
-   "at": "2026-12-27T15:11:45.741Z",
+   "at": "2026-12-27T15:17:02.187Z",
    "ok": true,
-   "ms": 522,
+   "ms": 693,
    "error": null
   }
  },
  "stream": {
-  "fails": 0,
-  "passes": 10,
+  "fails": 1,
+  "passes": 0,
   "incident": null,
   "last": {
-   "at": "2026-12-27T15:11:45.741Z",
-   "ok": true,
-   "ms": 1118,
-   "error": null
+   "at": "2026-12-27T15:17:02.187Z",
+   "ok": false,
+   "ms": 36327,
+   "error": "The operation was aborted due to timeout"
   }
  },
  "auth": {
   "fails": 0,
-  "passes": 6784,
+  "passes": 6785,
   "incident": null,
   "last": {
-   "at": "2026-12-27T15:11:45.741Z",
+   "at": "2026-12-27T15:17:02.187Z",
    "ok": true,
-   "ms": 570,
+   "ms": 836,
    "error": null
   }
  },
  "live": {
   "fails": 0,
-  "passes": 4447,
+  "passes": 4448,
   "incident": null,
   "last": {
-   "at": "2026-12-27T15:11:45.741Z",
+   "at": "2026-12-27T15:17:02.187Z",
    "ok": true,
-   "ms": 566,
+   "ms": 594,
    "error": null
   }
  }
